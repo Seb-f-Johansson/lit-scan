@@ -1,0 +1,19 @@
+{
+  "ai-exposure": {
+    "query": "\"AI exposure\" occupations labor market workers",
+    "since": 2024
+  },
+  "occ-networks": {
+    "query": "occupational mobility network transitions between occupations",
+    "since": 2023
+  },
+  "ai-frontier": {
+    "query": "\"generative AI\" labor market",
+    "months": 4,
+    "sort": "date"
+  },
+  "llm-productivity": {
+    "query": "\"large language model\" worker productivity experiment",
+    "since": 2024
+  }
+}
